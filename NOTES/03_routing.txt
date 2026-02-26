@@ -1,0 +1,19 @@
+03) ROUTING
+===========
+
+1) Router basics
+- router-outlet is the placeholder for routed components
+- routes map URL paths to components
+
+2) Typical routes
+- /items
+- /items/:id
+- wildcard route for 404
+
+3) Params
+- route param: /items/123
+- query param: /items?page=2&filter=abc
+
+4) Rule
+- keep route structure simple
+- list -> detail is the standard pattern

@@ -1,0 +1,22 @@
+01) BASICS
+==========
+
+1) What Angular is
+- A framework for building SPA web apps using TypeScript.
+- You build UI with Components (TS + HTML + CSS).
+- Angular updates the DOM for you (data binding).
+
+2) How an Angular app starts (high level)
+- main.ts boots the app
+- root component is loaded (AppComponent)
+- router-outlet shows pages if routing is used
+
+3) What I must know early
+- interpolation: {{ value }}
+- property binding: [value]="x"
+- event binding: (click)="doSomething()"
+- structural directives: *ngIf, *ngFor
+
+4) My rule
+- keep code small and readable
+- no any

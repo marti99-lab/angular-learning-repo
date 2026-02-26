@@ -1,0 +1,23 @@
+05) RXJS (IMPORTANT)
+===================
+
+1) Observable vs Promise
+- Promise: one value in future
+- Observable: stream of values (0..n), can be canceled
+
+2) Golden rules
+- prefer async pipe in template
+- do not nest subscribes
+- use switchMap for "search / route param / latest request wins"
+
+3) Operators I must know
+- map: transform value
+- tap: side effects (logging)
+- switchMap: switch to new observable, cancel previous
+- mergeMap: parallel
+- concatMap: queue
+- catchError: handle errors
+- finalize: always run at end (stop loading)
+
+4) Search input pattern
+- debounceTime + distinctUntilChanged

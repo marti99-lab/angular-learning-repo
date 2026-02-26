@@ -1,0 +1,16 @@
+EXERCISE 01) COUNTER APP
+=======================
+
+Goal:
+- build the smallest Angular UI and understand bindings
+
+Requirements:
+1) show a number
+2) button +1
+3) button -1
+4) button reset
+5) disable -1 if value is 0 (optional)
+
+Acceptance:
+- no errors in console
+- code is clean and readable

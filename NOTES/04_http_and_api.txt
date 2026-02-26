@@ -1,0 +1,23 @@
+04) HTTP AND API
+================
+
+1) HttpClient
+- Use Angular HttpClient for requests
+- Returns Observables
+
+2) DTO typing
+- Always create interfaces for API responses
+- Avoid any
+
+3) Typical UI state
+- loading: boolean
+- error: string | null
+- data: T | null
+
+4) Errors
+- catchError for request errors
+- show a readable message
+- log details in console (dev only)
+
+5) CORS note
+- If browser blocks request, it's usually backend headers problem, not Angular.

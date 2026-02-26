@@ -1,0 +1,20 @@
+99) DEBUGGING / COMMON ERRORS
+=============================
+
+1) NG5002 (template parse error)
+- usually broken HTML or wrong quotes
+- check: missing closing tag
+- check: (click)="..." and [prop]="..." syntax
+- check: unmatched braces {{ }}
+
+2) CORS
+- request works in Postman but not in browser
+- fix is backend: Access-Control-Allow-Origin etc.
+
+3) Node / npm issues
+- delete node_modules
+- delete package-lock.json
+- npm install again
+
+4) Port already used
+- ng serve --port 4201

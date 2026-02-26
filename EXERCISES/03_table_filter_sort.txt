@@ -1,0 +1,26 @@
+EXERCISE 03) TABLE FILTER + SORT
+================================
+
+Goal:
+- build a real-world list UI pattern
+
+Data:
+- create a local array of items (id, name, category, createdAt)
+
+Requirements:
+1) show items in a table
+2) filter input (by name)
+3) sorting:
+   - click header sorts by column
+   - click again toggles asc/desc
+4) performance:
+   - use trackBy in *ngFor
+
+Optional:
+- debounce filter input (RxJS)
+- show "no results" state
+
+Acceptance:
+- filter works instantly
+- sorting works correctly
+- code stays readable

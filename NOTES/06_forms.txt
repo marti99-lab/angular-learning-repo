@@ -1,0 +1,15 @@
+06) FORMS
+=========
+
+1) Two form styles
+- Template-driven (easy)
+- Reactive forms (recommended for real apps)
+
+2) Reactive form basics
+- FormGroup, FormControl
+- Validators (required, minLength, pattern)
+- Custom validators for business rules
+
+3) ValueChanges
+- form.valueChanges is an observable
+- useful for live validation + live search

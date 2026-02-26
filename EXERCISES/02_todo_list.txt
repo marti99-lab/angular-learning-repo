@@ -1,0 +1,17 @@
+EXERCISE 02) TODO LIST
+=====================
+
+Goal:
+- basic CRUD in the UI
+
+Requirements:
+1) input: new todo text
+2) add button adds item
+3) list items
+4) remove item
+5) toggle done
+6) save/load from localStorage (optional)
+
+Acceptance:
+- refresh keeps todos (if localStorage done)
+- no any types

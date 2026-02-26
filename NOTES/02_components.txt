@@ -1,0 +1,20 @@
+02) COMPONENTS
+==============
+
+1) Component = UI unit
+- selector: where it lives in HTML
+- template: HTML
+- styles: CSS
+- class: logic + data
+
+2) Data in / out
+- @Input() for data from parent to child
+- @Output() EventEmitter for child to parent
+
+3) Lifecycle (the ones I actually use)
+- ngOnInit(): init logic, load data
+- ngOnDestroy(): cleanup (subscriptions etc.)
+
+4) Change detection (quick idea)
+- Angular checks bindings and updates view
+- For performance: ChangeDetectionStrategy.OnPush can help

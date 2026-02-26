@@ -1,0 +1,20 @@
+EXERCISE 05) HTTP CLIENT DEMO
+=============================
+
+Goal:
+- call a backend API and show result
+
+Requirements:
+1) create a service using HttpClient
+2) define DTO interface
+3) show loading state while request runs
+4) show error state if request fails
+5) show result list if success
+
+Optional:
+- search input with debounceTime -> triggers new request
+- interceptor (add header)
+
+Acceptance:
+- no manual subscribe leaks
+- clean state handling

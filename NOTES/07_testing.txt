@@ -1,0 +1,14 @@
+07) TESTING
+===========
+
+1) What I should test
+- services (pure logic)
+- http services (with mocks)
+- components (render + interaction)
+
+2) What I keep simple
+- unit tests first
+- e2e later if needed
+
+3) Rule
+- tests should be small and deterministic

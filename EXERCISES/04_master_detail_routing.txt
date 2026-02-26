@@ -1,0 +1,20 @@
+EXERCISE 04) MASTER / DETAIL ROUTING
+===================================
+
+Goal:
+- learn routing like a normal app
+
+Routes:
+- /items
+- /items/:id
+
+Requirements:
+1) items page shows list
+2) clicking item navigates to /items/:id
+3) detail page reads route param
+4) if id not found -> show "not found"
+5) add a back button to list
+
+Acceptance:
+- direct link /items/2 works
+- invalid id shows not found
