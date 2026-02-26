@@ -1,4 +1,4 @@
-# EXERCISE 02) TODO LIST — SOLUTION (USEFUL VERSION)
+# EXERCISE 02) TODO LIST — SOLUTION
 
 This solution includes localStorage persistence (optional requirement), because it is the normal way.
 

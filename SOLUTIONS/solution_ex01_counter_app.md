@@ -1,4 +1,4 @@
-# EXERCISE 01) COUNTER APP — SOLUTION (USEFUL VERSION)
+# EXERCISE 01) COUNTER APP — SOLUTION
 
 This solution is written for a normal Angular repo with standalone components and routing.
 It includes:

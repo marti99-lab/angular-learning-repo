@@ -1,4 +1,4 @@
-# EXERCISE 03) TABLE FILTER + SORT — SOLUTION (USEFUL VERSION)
+# EXERCISE 03) TABLE FILTER + SORT — SOLUTION
 
 This solution uses a list page (table) and a simple local data array.
 It also includes trackBy via `@for (...; track item.id)`.

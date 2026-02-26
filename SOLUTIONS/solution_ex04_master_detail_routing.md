@@ -1,4 +1,4 @@
-# EXERCISE 04) MASTER / DETAIL ROUTING — SOLUTION (USEFUL VERSION)
+# EXERCISE 04) MASTER / DETAIL ROUTING — SOLUTION
 
 This solution assumes you already have:
 - Items list page at /items (Exercise 03)
