@@ -342,6 +342,20 @@ Implement the fix, commit the changes and merge them back into the main branch.
 - [ ] Debug common Angular development problems
 - [ ] Maintain a clean and structured codebase
 
+
+
+## 11. Modern Angular Features
+
+Additional topics for advanced Angular development:
+
+- [ ] Standalone components
+- [ ] Signals (`signal`, `computed`, `effect`)
+- [ ] Modern control flow (`@if`, `@for`, `@switch`)
+- [ ] Lazy loading of components and routes
+- [ ] Deferred loading with `@defer`
+- [ ] Signal-based inputs and outputs
+- [ ] Functional guards and interceptors
+- [ ] Angular DevTools and performance optimization
 ---
 
 *Personal Angular learning repository – continuous learning through practical development.*
